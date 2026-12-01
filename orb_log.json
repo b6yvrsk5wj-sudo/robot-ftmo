@@ -2169,5 +2169,93 @@
     "entry": 2761.3076171875,
     "sl": 2741.47314453125,
     "tp": 2800.9765625
+  },
+  {
+    "time": "2026-12-01T21:00:00.000Z",
+    "day": "2026-12-01",
+    "instrument": "US500",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 7405.35009765625,
+    "rGross": 0.06,
+    "rNet": 0.045
+  },
+  {
+    "time": "2026-12-01T21:00:00.000Z",
+    "day": "2026-12-01",
+    "instrument": "US500",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 7405.35009765625,
+    "rGross": 0.06,
+    "rNet": 0.045
+  },
+  {
+    "time": "2026-12-01T21:00:00.000Z",
+    "day": "2026-12-01",
+    "instrument": "US100",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 27520.474609375,
+    "rGross": 0.457,
+    "rNet": 0.448
+  },
+  {
+    "time": "2026-12-01T21:00:00.000Z",
+    "day": "2026-12-01",
+    "instrument": "US100",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 27520.474609375,
+    "rGross": 0.457,
+    "rNet": 0.448
+  },
+  {
+    "time": "2026-12-01T21:00:00.000Z",
+    "day": "2026-12-01",
+    "instrument": "US30",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 50946.96875,
+    "rGross": -0.111,
+    "rNet": -0.126
+  },
+  {
+    "time": "2026-12-01T21:00:00.000Z",
+    "day": "2026-12-01",
+    "instrument": "US30",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 50946.96875,
+    "rGross": -0.111,
+    "rNet": -0.126
+  },
+  {
+    "time": "2026-12-01T21:00:00.000Z",
+    "day": "2026-12-01",
+    "instrument": "US2000",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 2766.06103515625,
+    "rGross": 0.24,
+    "rNet": 0.214
+  },
+  {
+    "time": "2026-12-01T21:00:00.000Z",
+    "day": "2026-12-01",
+    "instrument": "US2000",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 2766.06103515625,
+    "rGross": 0.24,
+    "rNet": 0.214
   }
 ]
