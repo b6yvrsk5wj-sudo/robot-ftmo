@@ -2267,5 +2267,27 @@
     "entry": 2785.175048828125,
     "sl": 2765.11083984375,
     "tp": 2825.303466796875
+  },
+  {
+    "time": "2026-12-02T21:00:00.000Z",
+    "day": "2026-12-02",
+    "instrument": "US2000",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 2781.08740234375,
+    "rGross": -0.204,
+    "rNet": -0.229
+  },
+  {
+    "time": "2026-12-02T21:00:00.000Z",
+    "day": "2026-12-02",
+    "instrument": "US2000",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 2781.08740234375,
+    "rGross": -0.204,
+    "rNet": -0.229
   }
 ]
