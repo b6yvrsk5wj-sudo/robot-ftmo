@@ -21,16 +21,10 @@
     },
     "done": false,
     "cancelled": false,
-    "lastT": 1796311800000,
-    "pos1": {
-      "dir": 1,
-      "e": 7378.830078125,
-      "sl": 7345.47021484375,
-      "tp": 7412.18994140625,
-      "t": 1796311800000,
-      "risk": 33.35986328125
-    },
-    "entered": true
+    "lastT": 1796315400000,
+    "pos1": null,
+    "entered": true,
+    "result1": "OBJECTIF +0.98R"
   },
   "US100": {
     "day": "2026-12-03",
@@ -48,7 +42,7 @@
     },
     "done": false,
     "cancelled": false,
-    "lastT": 1796311800000,
+    "lastT": 1796315400000,
     "pos1": {
       "dir": 1,
       "e": 27510.66015625,
@@ -75,7 +69,7 @@
     },
     "done": false,
     "cancelled": false,
-    "lastT": 1796311800000,
+    "lastT": 1796315400000,
     "pos1": {
       "dir": 1,
       "e": 51011.9296875,
@@ -102,7 +96,7 @@
     },
     "done": false,
     "cancelled": false,
-    "lastT": 1796311800000,
+    "lastT": 1796315400000,
     "pos1": {
       "dir": 1,
       "e": 2774.76611328125,
