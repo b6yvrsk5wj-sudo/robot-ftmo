@@ -21,7 +21,7 @@
     },
     "done": false,
     "cancelled": false,
-    "lastT": 1797348600000,
+    "lastT": 1797352200000,
     "pos1": {
       "dir": -1,
       "e": 6949.06005859375,
@@ -41,7 +41,7 @@
     "pos": null,
     "done": false,
     "cancelled": false,
-    "lastT": 1797348600000
+    "lastT": 1797352200000
   },
   "US30": {
     "day": "2026-12-15",
@@ -59,7 +59,7 @@
     },
     "done": false,
     "cancelled": false,
-    "lastT": 1797348600000,
+    "lastT": 1797352200000,
     "pos1": {
       "dir": -1,
       "e": 48101.51171875,
@@ -86,7 +86,7 @@
     },
     "done": false,
     "cancelled": false,
-    "lastT": 1797348600000,
+    "lastT": 1797352200000,
     "pos1": {
       "dir": -1,
       "e": 2611.831787109375,
