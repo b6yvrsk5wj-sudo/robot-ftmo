@@ -3471,5 +3471,59 @@
     "entry": 2577.986083984375,
     "sl": 2592.1796875,
     "tp": 2549.598876953125
+  },
+  {
+    "time": "2026-12-16T17:30:00.000Z",
+    "day": "2026-12-16",
+    "instrument": "US500",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "STOP",
+    "exit": 6934.7900390625,
+    "rGross": -1,
+    "rNet": -1.018
+  },
+  {
+    "time": "2026-12-16T17:30:00.000Z",
+    "day": "2026-12-16",
+    "instrument": "US500",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "STOP",
+    "exit": 6934.7900390625,
+    "rGross": -1,
+    "rNet": -1.018
+  },
+  {
+    "time": "2026-12-16T16:30:00.000Z",
+    "day": "2026-12-16",
+    "instrument": "US30",
+    "event": "OPEN",
+    "dir": "LONG",
+    "entry": 47767.640625,
+    "sl": 47513.96875,
+    "tp": 48274.984375
+  },
+  {
+    "time": "2026-12-16T17:30:00.000Z",
+    "day": "2026-12-16",
+    "instrument": "US2000",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "STOP",
+    "exit": 2592.1796875,
+    "rGross": -1,
+    "rNet": -1.035
+  },
+  {
+    "time": "2026-12-16T17:30:00.000Z",
+    "day": "2026-12-16",
+    "instrument": "US2000",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "STOP",
+    "exit": 2592.1796875,
+    "rGross": -1,
+    "rNet": -1.035
   }
 ]
