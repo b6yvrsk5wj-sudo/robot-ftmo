@@ -41,20 +41,14 @@
     "lo": 47513.96875,
     "r": 253.671875,
     "i0T": 1797431400000,
-    "pos": {
-      "dir": 1,
-      "e": 47767.640625,
-      "sl": 47513.96875,
-      "tp": 48274.984375,
-      "t": 1797438600000,
-      "risk": 253.671875
-    },
-    "done": false,
+    "pos": null,
+    "done": true,
     "cancelled": false,
-    "lastT": 1797449400000,
+    "lastT": 1797453000000,
     "pos1": null,
     "entered": true,
-    "result1": "OBJECTIF +0.98R"
+    "result1": "OBJECTIF +0.98R",
+    "result": "FIN DE SÉANCE +0.50R"
   },
   "US2000": {
     "day": "2026-12-16",
