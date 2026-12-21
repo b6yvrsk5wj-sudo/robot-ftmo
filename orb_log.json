@@ -3867,5 +3867,27 @@
     "exit": 49660.75,
     "rGross": -1,
     "rNet": -1.018
+  },
+  {
+    "time": "2026-12-21T21:00:00.000Z",
+    "day": "2026-12-21",
+    "instrument": "US500",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 7348.5400390625,
+    "rGross": -0.604,
+    "rNet": -0.622
+  },
+  {
+    "time": "2026-12-21T21:00:00.000Z",
+    "day": "2026-12-21",
+    "instrument": "US500",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 7348.5400390625,
+    "rGross": -0.604,
+    "rNet": -0.622
   }
 ]
