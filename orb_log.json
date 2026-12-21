@@ -3835,5 +3835,37 @@
     "entry": 49886.2109375,
     "sl": 49660.75,
     "tp": 50337.1328125
+  },
+  {
+    "time": "2026-12-21T16:30:00.000Z",
+    "day": "2026-12-21",
+    "instrument": "US500",
+    "event": "OPEN",
+    "dir": "SHORT",
+    "entry": 7320.83984375,
+    "sl": 7366.669921875,
+    "tp": 7229.1796875
+  },
+  {
+    "time": "2026-12-21T17:30:00.000Z",
+    "day": "2026-12-21",
+    "instrument": "US30",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "STOP",
+    "exit": 49660.75,
+    "rGross": -1,
+    "rNet": -1.018
+  },
+  {
+    "time": "2026-12-21T17:30:00.000Z",
+    "day": "2026-12-21",
+    "instrument": "US30",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "STOP",
+    "exit": 49660.75,
+    "rGross": -1,
+    "rNet": -1.018
   }
 ]
