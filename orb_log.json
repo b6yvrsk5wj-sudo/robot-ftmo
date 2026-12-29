@@ -4321,5 +4321,27 @@
     "entry": 2687.650390625,
     "sl": 2697.44384765625,
     "tp": 2675.16650390625
+  },
+  {
+    "time": "2026-12-29T18:30:00.000Z",
+    "day": "2026-12-29",
+    "instrument": "US100",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "OBJECTIF",
+    "exit": 27776.404296875,
+    "rGross": 1,
+    "rNet": 0.97
+  },
+  {
+    "time": "2026-12-29T18:30:00.000Z",
+    "day": "2026-12-29",
+    "instrument": "US2000",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "OBJECTIF",
+    "exit": 2682.59228515625,
+    "rGross": 0.516,
+    "rNet": 0.465
   }
 ]
