@@ -11,20 +11,14 @@
     "lo": 7397.919921875,
     "r": 20.10986328125,
     "i0T": 1798554600000,
-    "pos": {
-      "dir": -1,
-      "e": 7397.919921875,
-      "sl": 7418.02978515625,
-      "tp": 7357.7001953125,
-      "t": 1798558200000,
-      "risk": 20.10986328125
-    },
-    "done": false,
+    "pos": null,
+    "done": true,
     "cancelled": false,
-    "lastT": 1798572600000,
+    "lastT": 1798576200000,
     "pos1": null,
     "entered": true,
-    "result1": "OBJECTIF +0.96R"
+    "result1": "OBJECTIF +0.96R",
+    "result": "FIN DE SÉANCE +0.19R"
   },
   "US100": {
     "day": "2026-12-29",
@@ -32,20 +26,14 @@
     "lo": 27859.951171875,
     "r": 83.546875,
     "i0T": 1798554600000,
-    "pos": {
-      "dir": -1,
-      "e": 27859.951171875,
-      "sl": 27943.498046875,
-      "tp": 27692.857421875,
-      "t": 1798558200000,
-      "risk": 83.546875
-    },
-    "done": false,
+    "pos": null,
+    "done": true,
     "cancelled": false,
-    "lastT": 1798572600000,
+    "lastT": 1798576200000,
     "pos1": null,
     "entered": true,
-    "result1": "OBJECTIF +0.97R"
+    "result1": "OBJECTIF +0.97R",
+    "result": "FIN DE SÉANCE +1.21R"
   },
   "US30": {
     "day": "2026-12-29",
@@ -53,26 +41,14 @@
     "lo": 50406.19921875,
     "r": 178.7890625,
     "i0T": 1798554600000,
-    "pos": {
-      "dir": -1,
-      "e": 50406.19921875,
-      "sl": 50584.98828125,
-      "tp": 50048.62109375,
-      "t": 1798558200000,
-      "risk": 178.7890625
-    },
-    "done": false,
+    "pos": null,
+    "done": true,
     "cancelled": false,
-    "lastT": 1798572600000,
-    "pos1": {
-      "dir": -1,
-      "e": 50406.19921875,
-      "sl": 50584.98828125,
-      "tp": 50227.41015625,
-      "t": 1798558200000,
-      "risk": 178.7890625
-    },
-    "entered": true
+    "lastT": 1798576200000,
+    "pos1": null,
+    "entered": true,
+    "result": "FIN DE SÉANCE -0.29R",
+    "result1": "FIN DE SÉANCE -0.29R"
   },
   "US2000": {
     "day": "2026-12-29",
@@ -80,19 +56,13 @@
     "lo": 2690.01806640625,
     "r": 7.42578125,
     "i0T": 1798554600000,
-    "pos": {
-      "dir": -1,
-      "e": 2687.650390625,
-      "sl": 2697.44384765625,
-      "tp": 2675.16650390625,
-      "t": 1798558200000,
-      "risk": 9.79345703125
-    },
-    "done": false,
+    "pos": null,
+    "done": true,
     "cancelled": false,
-    "lastT": 1798572600000,
+    "lastT": 1798576200000,
     "pos1": null,
     "entered": true,
-    "result1": "OBJECTIF +0.47R"
+    "result1": "OBJECTIF +0.47R",
+    "result": "FIN DE SÉANCE +0.11R"
   }
 }
