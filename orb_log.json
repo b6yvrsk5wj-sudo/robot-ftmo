@@ -4343,5 +4343,16 @@
     "exit": 2682.59228515625,
     "rGross": 0.516,
     "rNet": 0.465
+  },
+  {
+    "time": "2026-12-29T19:30:00.000Z",
+    "day": "2026-12-29",
+    "instrument": "US500",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "OBJECTIF",
+    "exit": 7377.81005859375,
+    "rGross": 1,
+    "rNet": 0.96
   }
 ]
