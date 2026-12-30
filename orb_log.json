@@ -4515,5 +4515,27 @@
     "exit": 27551.935546875,
     "rGross": 2,
     "rNet": 1.978
+  },
+  {
+    "time": "2026-12-30T19:30:00.000Z",
+    "day": "2026-12-30",
+    "instrument": "US30",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "OBJECTIF",
+    "exit": 49975.6953125,
+    "rGross": 2,
+    "rNet": 1.977
+  },
+  {
+    "time": "2026-12-30T19:30:00.000Z",
+    "day": "2026-12-30",
+    "instrument": "US2000",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "OBJECTIF",
+    "exit": 2641.57275390625,
+    "rGross": 1.25,
+    "rNet": 1.225
   }
 ]
