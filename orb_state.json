@@ -11,20 +11,14 @@
     "lo": 7383.52001953125,
     "r": 18.18017578125,
     "i0T": 1798641000000,
-    "pos": {
-      "dir": -1,
-      "e": 7383.52001953125,
-      "sl": 7401.7001953125,
-      "tp": 7347.15966796875,
-      "t": 1798644600000,
-      "risk": 18.18017578125
-    },
-    "done": false,
+    "pos": null,
+    "done": true,
     "cancelled": false,
-    "lastT": 1798644600000,
+    "lastT": 1798648200000,
     "pos1": null,
     "entered": true,
-    "result1": "OBJECTIF +0.96R"
+    "result1": "OBJECTIF +0.96R",
+    "result": "OBJECTIF +1.96R"
   },
   "US100": {
     "day": "2026-12-30",
@@ -42,7 +36,7 @@
     },
     "done": false,
     "cancelled": false,
-    "lastT": 1798644600000,
+    "lastT": 1798648200000,
     "pos1": null,
     "entered": true,
     "result1": "OBJECTIF +0.98R"
@@ -63,7 +57,7 @@
     },
     "done": false,
     "cancelled": false,
-    "lastT": 1798644600000,
+    "lastT": 1798648200000,
     "pos1": null,
     "entered": true,
     "result1": "OBJECTIF +0.98R"
@@ -84,7 +78,7 @@
     },
     "done": false,
     "cancelled": false,
-    "lastT": 1798644600000,
+    "lastT": 1798648200000,
     "pos1": null,
     "entered": true,
     "result1": "OBJECTIF +0.47R"
