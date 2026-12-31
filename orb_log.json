@@ -4621,5 +4621,49 @@
     "exit": 2600.69677734375,
     "rGross": 1,
     "rNet": 0.973
+  },
+  {
+    "time": "2026-12-31T21:00:00.000Z",
+    "day": "2026-12-31",
+    "instrument": "US500",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 7266.93017578125,
+    "rGross": 0.216,
+    "rNet": 0.198
+  },
+  {
+    "time": "2026-12-31T21:00:00.000Z",
+    "day": "2026-12-31",
+    "instrument": "US100",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 27270.06640625,
+    "rGross": 0.074,
+    "rNet": 0.064
+  },
+  {
+    "time": "2026-12-31T21:00:00.000Z",
+    "day": "2026-12-31",
+    "instrument": "US30",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 49529.62109375,
+    "rGross": 0.23,
+    "rNet": 0.214
+  },
+  {
+    "time": "2026-12-31T21:00:00.000Z",
+    "day": "2026-12-31",
+    "instrument": "US2000",
+    "event": "CLOSE",
+    "variant": "base",
+    "outcome": "FIN DE SÉANCE",
+    "exit": 2621.4326171875,
+    "rGross": -0.101,
+    "rNet": -0.128
   }
 ]
