@@ -4588,5 +4588,38 @@
     "exit": 49332.94921875,
     "rGross": 1,
     "rNet": 0.984
+  },
+  {
+    "time": "2026-12-31T18:30:00.000Z",
+    "day": "2026-12-31",
+    "instrument": "US500",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "OBJECTIF",
+    "exit": 7231.02001953125,
+    "rGross": 1,
+    "rNet": 0.983
+  },
+  {
+    "time": "2026-12-31T18:30:00.000Z",
+    "day": "2026-12-31",
+    "instrument": "US100",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "OBJECTIF",
+    "exit": 27043.23828125,
+    "rGross": 1,
+    "rNet": 0.99
+  },
+  {
+    "time": "2026-12-31T18:30:00.000Z",
+    "day": "2026-12-31",
+    "instrument": "US2000",
+    "event": "CLOSE",
+    "variant": "1R",
+    "outcome": "OBJECTIF",
+    "exit": 2600.69677734375,
+    "rGross": 1,
+    "rNet": 0.973
   }
 ]
